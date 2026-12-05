@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fish Audio × 飞影数字人口播"
+  short_description: "用自己的克隆音或原声录音，驱动飞影个人数字人生成口播视频"
+  default_prompt: "用 $fish-hifly 把我提供的文案或录音做成个人数字人口播视频。"
